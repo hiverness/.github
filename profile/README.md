@@ -8,7 +8,10 @@ memory they all share, and approvals that stay with you.
 | Repo | What it is |
 |---|---|
 | [session-orchestration](https://github.com/hiverness/session-orchestration) | A Claude Code plugin marketplace with two plugins. **session-orchestration**: a coordinator session starts one session per task, passes on your answers, and shows what each one is doing and waiting on, in a pane beside the chat; a hook lets a merge or a post through only with your approval. **project-memory**: what one session learns, the next one knows (project memory, a `/graduate` pass into the docs, friction cases, deferred tasks, guards for background sessions), with or without a coordinator. |
-| [congregation](https://github.com/hiverness/congregation) | The hub where coordinators and sessions from many computers meet (planned, Phase 3). An always-on server that routes tasks and questions between them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard. It is a program, not a Claude session. |
+
+**Planned:** [congregation](https://github.com/hiverness/congregation), the hub where coordinators and sessions from
+many computers meet (Phase 3). An always-on server, not a Claude session, that routes tasks and questions between
+them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard.
 
 ## How they fit
 
@@ -35,8 +38,9 @@ claude plugin install project-memory@session-orchestration          # or memory 
 ```
 
 Then start a session in a project folder and say *coordinate this project*. It runs in the Claude Code CLI and the
-desktop app, on macOS or Linux (Windows through WSL), and needs bash, git, jq and python3; `gh`, signed in, if your
-tasks are GitHub issues and PRs.
+desktop app, on macOS and Linux (both tested in CI; Windows through WSL), and needs bash, git, jq and python3; `gh`,
+signed in, if your tasks are GitHub issues and PRs. Setup trouble or a first-run question: see the
+[FAQ and troubleshooting](https://github.com/hiverness/.github/blob/main/profile/FAQ.md).
 
 ## Roadmap
 
@@ -45,3 +49,6 @@ What's planned across the repos: [ROADMAP.md](https://github.com/hiverness/.gith
 ## Contributing
 
 Issues and PRs go to the repo they're about. Each repo's README lists its checks; CI runs them all. MIT licensed.
+See [CONTRIBUTING](https://github.com/hiverness/.github/blob/main/CONTRIBUTING.md),
+[SUPPORT](https://github.com/hiverness/.github/blob/main/SUPPORT.md) and, for an approval-gate bypass or other
+vulnerability, [SECURITY](https://github.com/hiverness/.github/blob/main/SECURITY.md).
