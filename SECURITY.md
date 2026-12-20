@@ -23,4 +23,4 @@ publish an advisory, crediting you unless you'd rather not be named.
 
 ## Supported versions
 
-Only the latest release of each plugin gets fixes. Turn on auto-update or run `claude plugin update` to stay on it.
+Only the latest release of each plugin gets fixes. Turn on auto-update or run `claude plugin marketplace update session-orchestration`, then `claude plugin update <plugin>@session-orchestration`, to stay on it.

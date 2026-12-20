@@ -6,7 +6,7 @@ Thanks for helping. This file covers every hiverness repo that has no CONTRIBUTI
 
 - **Bugs and feature requests** go in the issues of the repo they're about. Search first; add a 👍 to an existing
   issue rather than opening a duplicate.
-- **Questions** go to Discussions, not issues: see [SUPPORT.md](SUPPORT.md).
+- **Questions** go to Discussions where a repo has them: see [SUPPORT.md](SUPPORT.md).
 - **Security problems**, an approval-gate bypass above all, never go in a public issue: see
   [SECURITY.md](SECURITY.md).
 - For a large change, open an issue first so we can agree on the shape before you write it.
@@ -21,4 +21,4 @@ Thanks for helping. This file covers every hiverness repo that has no CONTRIBUTI
 
 ## License
 
-Each repo's LICENSE applies (MIT). By opening a PR you agree your contribution is licensed under it.
+hiverness code is MIT licensed. By opening a PR you agree your contribution is licensed under the MIT License.

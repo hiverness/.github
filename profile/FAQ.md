@@ -4,10 +4,10 @@
 
 ```
 claude --version && git --version && jq --version && python3 --version && bash --version | head -1
-gh auth status   # only if your tasks are GitHub issues and PRs
+gh auth status
 ```
 
-Each line should print a version. A missing one: install it with your package manager (`brew install jq`,
+Each line should print a version (`gh auth status` matters only if your tasks are GitHub issues and PRs). A missing one: install it with your package manager (`brew install jq`,
 `sudo apt install jq`, …) and run the check again.
 
 ## Which systems work?
@@ -37,5 +37,5 @@ Code CLI and the desktop app.
 
 ## How do I stay up to date?
 
-Turn on auto-update for the marketplace, or run `claude plugin update` now and then. Only the latest release gets
+Turn on auto-update for the marketplace, or now and then run `claude plugin marketplace update session-orchestration`, then `claude plugin update <plugin>@session-orchestration`. Only the latest release gets
 fixes.
