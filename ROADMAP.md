@@ -11,13 +11,12 @@ The hub's plan, phase by phase, is in
 smaller work live in each repo's issues, such as
 [session-orchestration's](https://github.com/hiverness/session-orchestration/issues).
 
-Last updated: 2026-12-04.
+Last updated: 2026-12-21.
 
 ## Now
 
 | Item | Repo | Issue |
 |---|---|---|
-| **Finish the move to hiverness.** The repo now lives at `hiverness/session-orchestration`, but its README, install command, plugin manifests and licenses still name the old owner. One PR updates them. Until it lands, the old URLs redirect. | session-orchestration | none |
 | **Hold a pane answer until its gate has run.** A held answer can be sent before its approval gate has checked it. In progress, @Worple. | session-orchestration | [#346](https://github.com/hiverness/session-orchestration/issues/346) |
 
 ## Next
