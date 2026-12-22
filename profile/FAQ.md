@@ -10,6 +10,20 @@ gh auth status
 Each line should print a version (`gh auth status` matters only if your tasks are GitHub issues and PRs). A missing one: install it with your package manager (`brew install jq`,
 `sudo apt install jq`, …) and run the check again.
 
+## Is it only for Claude?
+
+No, but you need Claude Code today: the tools install as Claude Code plugins, and the coordinator is a Claude Code
+session. Task sessions can also run on Gemini, through Google's Antigravity CLI (`agy`), signed in on an AI Pro
+subscription. You choose the model for each kind of task; releases and research can't run on Gemini. A Gemini session
+has no pane and loads no plugins, and it reports when its run ends. Details:
+[Gemini workers](https://github.com/hiverness/session-orchestration/blob/main/plugins/session-orchestration/features/gemini.md).
+
+## Which code hosts and trackers work?
+
+GitHub works out of the box. Jira, Bitbucket and Forgejo need an adapter and a CLI of your own
+([plugin README](https://github.com/hiverness/session-orchestration/blob/main/plugins/session-orchestration/README.md)).
+GitLab and Linear are planned: see the [roadmap](../ROADMAP.md).
+
 ## Which systems work?
 
 macOS and Linux, both tested in CI on every PR. Windows works through WSL (below). The plugins run in the Claude

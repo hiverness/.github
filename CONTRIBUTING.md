@@ -9,7 +9,8 @@ Thanks for helping. This file covers every hiverness repo that has no CONTRIBUTI
 - **Questions** go to Discussions where a repo has them: see [SUPPORT.md](SUPPORT.md).
 - **Security problems**, an approval-gate bypass above all, never go in a public issue: see
   [SECURITY.md](SECURITY.md).
-- For a large change, open an issue first so we can agree on the shape before you write it.
+- For a large change, such as support for another agent, code host or tracker, check the [roadmap](ROADMAP.md) (GitLab
+  and Linear already have an owner), then open an issue so we can agree on the shape before you write it.
 
 ## Pull requests
 
