@@ -7,6 +7,8 @@ shared project memory, and approvals that stay with you.
   on Claude Code, or on Gemini through
   [Google's Antigravity CLI](https://github.com/hiverness/session-orchestration/blob/main/plugins/session-orchestration/features/gemini.md).
   GitHub works out of the box.
+- **Direction**: accounts from Claude, Gemini, OpenAI (not supported yet) and others should become interchangeable
+  sources of models and tokens, so we prefer designs that aren't tied to one provider.
 - **Planned**: teams working across many computers through one shared hub, and GitLab and Linear beside GitHub. See the
   [roadmap](https://github.com/hiverness/.github/blob/main/ROADMAP.md).
 

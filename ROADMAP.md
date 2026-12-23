@@ -12,7 +12,14 @@ The hub's plan, phase by phase, is in
 smaller work live in each repo's issues, such as
 [session-orchestration's](https://github.com/hiverness/session-orchestration/issues).
 
-Last updated: 2026-12-22.
+Last updated: 2026-12-23.
+
+## Direction: not tied to one provider
+
+Accounts from Claude, Gemini, OpenAI and others should become interchangeable sources of models and tokens. This is a
+principle for decisions, not a scheduled item: when we choose between designs, we prefer the one that isn't tied to
+one provider. Today the coordinator runs on Claude Code, and task sessions run on Claude Code or on Gemini through
+Google's Antigravity CLI (`agy`). OpenAI isn't supported yet.
 
 ## Now
 
