@@ -1,20 +1,32 @@
 # hiverness
 
-Tools for running many Claude Code sessions together: one session per task, a coordinator that keeps track of them,
-memory they all share, and approvals that stay with you.
+Tools for running many AI coding sessions together: one session per task, a coordinator that keeps track of them,
+shared project memory, and approvals that stay with you.
+
+- **Today**: the tools install as Claude Code plugins, and the coordinator is a Claude Code session. Task sessions run
+  on Claude Code, or on Gemini through
+  [Google's Antigravity CLI](https://github.com/hiverness/session-orchestration/blob/main/plugins/session-orchestration/features/gemini.md).
+  GitHub works out of the box.
+- **Direction**: accounts from Claude, Gemini, OpenAI (not supported yet) and others should become interchangeable
+  sources of models and tokens, so we prefer designs that aren't tied to one provider.
+- **Planned**: teams working across many computers through one shared hub, and GitLab and Linear beside GitHub. See the
+  [roadmap](https://github.com/hiverness/.github/blob/main/ROADMAP.md).
 
 ## Repos
 
 | Repo | What it is |
 |---|---|
 | [session-orchestration](https://github.com/hiverness/session-orchestration) | A Claude Code plugin marketplace with two plugins. **session-orchestration**: a coordinator session starts one session per task, passes on your answers, and shows what each one is doing and waiting on, in a pane beside the chat; a hook lets a merge or a post through only with your approval. **project-memory**: what one session learns, the next one knows (project memory, a `/graduate` pass into the docs, friction cases, deferred tasks, guards for background sessions), with or without a coordinator. |
-| [congregation](https://github.com/hiverness/congregation) | The hub where coordinators and sessions from many computers meet (planned, Phase 3). An always-on server that routes tasks and questions between them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard. It is a program, not a Claude session. |
+
+**Planned:** [congregation](https://github.com/hiverness/congregation), the hub where coordinators and sessions from
+many computers meet (Phase 3). An always-on server, not an AI session, that routes tasks and questions between
+them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard.
 
 ## How they fit
 
 ```
 you ── pane / phone ──> coordinator ──> task sessions (one per ticket, each ending in a PR)
-                            │  every session reads and adds to the project memory
+                            │  Claude Code sessions read and add to the project memory
                             └── link ──> another person's coordinator
                             └── congregation, the hub (planned) <── the group's dashboard
 ```
@@ -28,6 +40,8 @@ you ── pane / phone ──> coordinator ──> task sessions (one per ticke
 
 ## Install
 
+You need Claude Code to install and run the coordinator, whichever agent does the tasks:
+
 ```
 claude plugin marketplace add hiverness/session-orchestration
 claude plugin install session-orchestration@session-orchestration   # the coordinator, with project-memory
@@ -35,8 +49,10 @@ claude plugin install project-memory@session-orchestration          # or memory 
 ```
 
 Then start a session in a project folder and say *coordinate this project*. It runs in the Claude Code CLI and the
-desktop app, on macOS or Linux (Windows through WSL), and needs bash, git, jq and python3; `gh`, signed in, if your
-tasks are GitHub issues and PRs.
+desktop app, on macOS and Linux (both tested in CI; Windows through WSL), and needs bash, git, jq and python3; `gh`,
+signed in, if your tasks are GitHub issues and PRs. Gemini task sessions also need Google's `agy` CLI, signed in on
+an AI Pro subscription. Setup trouble or a first-run question: see the
+[FAQ and troubleshooting](https://github.com/hiverness/.github/blob/main/profile/FAQ.md).
 
 ## Roadmap
 
@@ -45,3 +61,6 @@ What's planned across the repos: [ROADMAP.md](https://github.com/hiverness/.gith
 ## Contributing
 
 Issues and PRs go to the repo they're about. Each repo's README lists its checks; CI runs them all. MIT licensed.
+See [CONTRIBUTING](https://github.com/hiverness/.github/blob/main/CONTRIBUTING.md),
+[SUPPORT](https://github.com/hiverness/.github/blob/main/SUPPORT.md) and, for an approval-gate bypass or other
+vulnerability, [SECURITY](https://github.com/hiverness/.github/blob/main/SECURITY.md).
