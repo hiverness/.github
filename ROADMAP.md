@@ -13,7 +13,7 @@ The hub's plan, phase by phase, is in
 smaller work live in each repo's issues, such as
 [session-orchestration's](https://github.com/hiverness/session-orchestration/issues).
 
-Last updated: 2026-12-23.
+Last updated: 2026-12-25.
 
 ## Direction: not tied to one provider
 
@@ -21,6 +21,19 @@ Accounts from Claude, Gemini, OpenAI and others should become interchangeable so
 principle for decisions, not a scheduled item: when we choose between designs, we prefer the one that isn't tied to
 one provider. Today the coordinator runs on Claude Code, and task sessions run on Claude Code or on Gemini through
 Google's Antigravity CLI (`agy`). OpenAI isn't supported yet.
+
+## Who does what
+
+Three parts share the work; the [FAQ](profile/FAQ.md#what-do-the-names-mean) says what each one is.
+
+| Part | Runs | Does | Today |
+|---|---|---|---|
+| [congregation](https://github.com/hiverness/congregation) | one per group | Routes tasks and questions between people's coordinators. | Planned: Phases 3 and 4 below. |
+| [session-orchestration](https://github.com/hiverness/session-orchestration) | on each person's computer | Splits work into sessions, and picks each one's model and account by how much of the usage limit is left. | Works. It weighs the limits when a session starts, for each kind of task you give a list of models. In hivemind it picks the model, not yet the account. |
+| hivemind | on each person's computer | Runs and shows the sessions, waits for limit resets, and moves a stopped session to what session-orchestration picks. | Works for its owner; not published, and optional. Moving a stopped session is partly built: only between the two usage limits of Google's `agy`, and hivemind still chooses the target itself. |
+
+**Proposed, not in the hub design yet:** each computer would tell congregation only "has room" or "running short", so
+that work can go to someone with room. It would never send accounts or usage numbers.
 
 ## Now
 
