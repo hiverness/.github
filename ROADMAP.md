@@ -8,7 +8,8 @@ from GitHub to GitLab and Linear. Horizons, not dates:
 - **Later**: wanted, but waits on something named in the item, or is still to be decided.
 
 The hub's plan, phase by phase, is in
-[docs/hub-design.md](https://github.com/hiverness/session-orchestration/blob/main/docs/hub-design.md). Bugs and
+[docs/hub-design.md](https://github.com/hiverness/session-orchestration/blob/main/docs/hub-design.md); the
+[FAQ](profile/FAQ.md#what-do-the-names-mean) explains the names used here. Bugs and
 smaller work live in each repo's issues, such as
 [session-orchestration's](https://github.com/hiverness/session-orchestration/issues).
 
@@ -34,7 +35,7 @@ Google's Antigravity CLI (`agy`). OpenAI isn't supported yet.
 | Item | Repo | Issue |
 |---|---|---|
 | **One signed approval record.** Every answer source (a pane click, a phone tap, later the hub) makes the same record: the action, a hash of the exact content it approves, the session, an expiry and the signing key, all signed. The approval hooks check that record instead of matching text. Step 1 of the hub plan. | session-orchestration | none |
-| **Hub server (Phase 3).** A small always-on program, not an AI session, built on Node 22 and SQLite. It routes tasks and questions between coordinators, keeps the queues and timeouts, lets the first allowed answer win and logs every answer. Its web dashboard sits behind GitHub login and is built for a phone first. The repo owns the API contract (`/api/v1`, the message kinds, the signed record's format) and publishes it as JSON Schema with fixtures, so the plugin tests against it without a running hub. Done when someone answers on a phone, everyone sees "answered by @x", and the answer is in the audit log. Owned by @Worple. Waits on the signed approval record. | [congregation](https://github.com/hiverness/congregation) | none |
+| **The hub (Phase 3).** A small always-on program, not an AI session, built on Node 22 and SQLite. It routes tasks and questions between coordinators, keeps the queues and timeouts, lets the first allowed answer win and logs every answer. Its web dashboard sits behind GitHub login and is built for a phone first. The repo owns the API contract (`/api/v1`, the message kinds, the signed record's format) and publishes it as JSON Schema with fixtures, so the plugin tests against it without a running hub. Done when someone answers on a phone, everyone sees "answered by @x", and the answer is in the audit log. Owned by @Worple. Waits on the signed approval record. | [congregation](https://github.com/hiverness/congregation) | none |
 
 ## Later
 
