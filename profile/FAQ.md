@@ -24,7 +24,7 @@ Each line should print a version (`gh auth status` matters only if your tasks ar
 - **Hub**: the planned always-on server that will route tasks and questions between people's coordinators. It is a
   program, not an AI session. **congregation** is its repo; *hub server* means the same thing.
 - **Department**: in the hub's plan, one person's coordinator and its task sessions, connected to the hub.
-- **Coordinator app**: a separate app that hosts the coordinator and task sessions, and shows approvals in its own
+- **Coordinator app** (hivemind): a separate app that hosts the coordinator and task sessions, and shows approvals in its own
   inbox instead of the pane. It isn't published, and you don't need it. Some docs say just *the app*.
 
 ## Is it only for Claude?
