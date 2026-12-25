@@ -18,14 +18,16 @@ shared project memory, and approvals that stay with you.
 |---|---|
 | [session-orchestration](https://github.com/hiverness/session-orchestration) | A Claude Code plugin marketplace with two plugins. **session-orchestration**: a coordinator session starts one session per task, passes on your answers, and shows what each one is doing and waiting on, in a pane beside the chat; a hook lets a merge or a post through only with your approval. **project-memory**: what one session learns, the next one knows (project memory, a `/graduate` pass into the docs, friction cases, deferred tasks, guards for background sessions), with or without a coordinator. |
 
-**Planned:** [congregation](https://github.com/hiverness/congregation), the hub where coordinators and sessions from
-many computers meet (Phase 3). An always-on server, not an AI session, that routes tasks and questions between
-them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard.
+**Planned:** [congregation](https://github.com/hiverness/congregation), the hub where coordinators from many
+computers meet (Phase 3). An always-on server, not an AI session, that routes tasks and questions between them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard.
 
 ## How they fit
 
+New to the words? See
+[What do the names mean?](https://github.com/hiverness/.github/blob/main/profile/FAQ.md#what-do-the-names-mean)
+
 ```
-you ── pane / phone ──> coordinator ──> task sessions (one per ticket, each ending in a PR)
+you ── pane / phone ──> coordinator ──> task sessions (one per task; code tasks end in a PR)
                             │  Claude Code sessions read and add to the project memory
                             └── link ──> another person's coordinator
                             └── congregation, the hub (planned) <── the group's dashboard
