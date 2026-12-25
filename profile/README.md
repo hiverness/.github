@@ -21,6 +21,8 @@ shared project memory, and approvals that stay with you.
 **Planned:** [congregation](https://github.com/hiverness/congregation), the hub where coordinators from many
 computers meet (Phase 3). An always-on server, not an AI session, that routes tasks and questions between them: the first allowed answer wins, and every answer goes in an audit log, on a phone-first dashboard.
 
+**Not published:** hivemind, the coordinator app: a separate app that hosts the coordinator and task sessions. You don't need it.
+
 ## How they fit
 
 New to the words? See
