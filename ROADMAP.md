@@ -29,7 +29,7 @@ Three parts share the work; the [FAQ](profile/FAQ.md#what-do-the-names-mean) say
 | Part | Runs | Does | Today |
 |---|---|---|---|
 | [congregation](https://github.com/hiverness/congregation) | one per group | Routes tasks and questions between people's coordinators. | Planned: Phases 3 and 4 below. |
-| [session-orchestration](https://github.com/hiverness/session-orchestration) | on each person's computer | Splits work into sessions, and picks each one's model and account by how much of the usage limit is left. | Works. It weighs the limits when a session starts, for each kind of task you give a list of models. In hivemind it picks the model, not yet the account. |
+| [session-orchestration](https://github.com/hiverness/session-orchestration) | on each person's computer | Splits work into sessions, and picks each one's model and account by how much of the usage limit is left. | Works. It weighs the limits when a session starts, for each kind of task you give a list of models; it picks the account too with `features.accounts` on, but not yet in hivemind. Without hivemind, it also resumes a session after the 5-hour limit resets. |
 | hivemind | on each person's computer | Runs and shows the sessions, waits for limit resets, and moves a stopped session to what session-orchestration picks. | Works for its owner; not published, and optional. Moving a stopped session is partly built: only between the two usage limits of Google's `agy`, and hivemind still chooses the target itself. |
 
 **Proposed, not in the hub design yet:** each computer would tell congregation only "has room" or "running short", so
